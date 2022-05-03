@@ -9,8 +9,10 @@
 
 #常看头#
 湖南卫视1,http://183.207.255.197/live/program/live/hnwshd/2300000/mnf.m3u8#
+
 湖南卫视2,http://coocaa-ynbit-ws.ifengli.com:2386/live/hnws-hd/1.m3u8#
-湖南卫视3,http://39.134.65.162/PLTV/88888888/224/3221225506/index.m3u8#
+
+湖南卫3,http://39.134.65.162/PLTV/88888888/224/3221225506/index.m3u8#
 浙江卫视1,http://hw-m-l.cztv.com/channels/lantian/channel01/360p.m3u8#
 浙江卫视2,http://183.207.255.197/live/program/live/zjwshd/2300000/mnf.m3u8#
 浙江卫视3,http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227393/index.m3u8#
